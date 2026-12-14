@@ -1,0 +1,174 @@
+review_id,app_version,stars,review_date,review_text,device
+R0001,3.4.0,1,2026-07-17,Search returns no results even for things I know exist.,iOS
+R0002,3.4.0,2,2026-03-11,Notifications don't arrive until I open the app manually.,iOS
+R0003,3.4.0,3,2026-09-10,Need Face ID support for login.,Android
+R0004,3.4.1,5,2026-02-20,"@priya_s Great update, everything feels faster and smoother.",Android
+R0005,3.3.0,2,2026-09-01,Would be great to export reports to Excel or CSV.,iOS
+R0006,3.4.0,3,2026-01-21,"Please add a dark mode, my eyes hurt at night.",iOS
+R0007,3.4.1,4,2026-09-22,I wish I could access my data without internet.,Android
+R0008,3.4.1,5,2026-04-19,Please add calendar sync and let me customise notifications.,Android
+R0009,3.4.0,2,2026-04-10,I want to choose which reminders I get.,iOS
+R0010,3.4.0,5,2026-01-28,Please add fingerprint or Face ID login.,Android
+R0011,3.4.0,1,2026-11-23,"Can't log in, it says invalid password even though I just reset it.",iOS
+R0012,3.2.0,2,2026-06-20,Payment fails at checkout and I still get charged.,iOS
+R0013,3.4.0,2,2026-06-12,App crashes every time I open it after the update.,iOS
+R0014,3.3.0,1,2026-12-03,Duplicate entries keep showing up after every sync.,iOS
+R0015,3.3.0,5,2026-05-28,"Best app in its category, highly recommend.",Android
+R0016,3.4.1,1,2026-11-11,Battery drain is terrible since the last version.,iOS
+R0017,3.4.1,5,2026-01-22,"Great update, everything feels faster and smoother.",iOS
+R0018,3.4.0,3,2026-10-05,Battery drain is terrible since the last version.,Android
+R0019,3.4.0,1,2026-04-29,Keeps crashing when I try to upload a photo.,Android
+R0020,3.4.0,3,2026-04-24,Would be great to export reports to Excel or CSV.,Android
+R0021,3.4.0,5,2026-05-16,@sarah.m Wish there was a widget for quick access.,Android
+R0022,3.4.0,1,2026-01-02,The app is extremely slow to load the home screen.,iOS
+R0023,3.4.0,2,2026-09-20,Screen goes blank after tapping the settings icon.,iOS
+R0024,3.3.0,4,2026-08-24,I wish I could access my data without internet.,Android
+R0025,3.3.0,2,2026-05-23,ऐप बहुत अच्छा है लेकिन लॉगिन में दिक्कत आ रही है।,Android
+R0026,3.4.1,2,2026-11-07,Duplicate entries keep showing up after every sync.,iOS
+R0027,3.4.0,3,2026-03-29,The app is extremely slow to load the home screen.,iOS
+R0028,3.4.0,3,2026-08-17,Would love a dark mode option.,iOS
+R0029,3.2.0,4,2026-05-31,"Add offline access please, travelling a lot and signal is bad.",Android
+R0030,3.4.0,2,2026-04-16,Keeps crashing when I try to upload a photo.,iOS
+R0031,3.3.0,1,2026-01-15,"Sync is stuck on 'syncing...' forever, my data never updates.",Android
+R0032,3.3.0,4,2026-10-27,@john_doe21 Wish there was a widget for quick access.,iOS
+R0033,3.4.0,4,2026-05-04,Why does it need access to my contacts? Just asking.,Android
+R0034,3.4.0,5,2026-07-06,Calendar integration is badly needed.,Android
+R0035,3.4.1,5,2026-03-29,Dark theme needed! The white background is blinding in bed.,Android
+R0036,3.4.1,3,2026-05-01,@priya_s Need Face ID support for login.,iOS
+R0037,3.4.1,3,2026-09-26,I want to choose which reminders I get.,Android
+R0038,3.4.0,4,2026-05-05,"Please add a dark mode, my eyes hurt at night.",Android
+R0039,3.2.0,2,2026-10-26,Duplicate entries keep showing up after every sync.,iOS
+R0040,3.3.0,3,2026-12-02,Is there a web version of this app?,iOS
+R0041,3.4.0,2,2026-11-28,Login screen freezes and I have to force close the app.,iOS
+R0042,3.2.0,2,2026-01-08,Notifications don't arrive until I open the app manually.,iOS
+R0043,3.2.0,3,2026-08-13,Why is there still no night mode? Every other app has one.,Android
+R0044,3.3.0,3,2026-10-20,"Need offline support, the app is useless without a connection.",Android
+R0045,3.4.0,3,2026-11-14,I want to choose which reminders I get.,Android
+R0046,3.3.0,4,2026-11-30,Why is there still no night mode? Every other app has one.,iOS
+R0047,3.4.1,1,2026-02-21,The app is extremely slow to load the home screen.,iOS
+R0048,3.4.0,5,2026-09-03,"@sarah.m Great update, everything feels faster and smoother.",iOS
+R0049,3.4.1,5,2026-10-20,"Missing export feature, I have to screenshot everything.",Android
+R0050,3.4.1,4,2026-11-19,"Recommended by a friend, still trying it out.",Android
+R0051,3.3.0,2,2026-09-16,Love the app but please add dark mode and also offline mode.,Android
+R0052,3.3.0,5,2026-09-05,"Let me customise notifications, too many alerts and I can't turn off specific ones.",Android
+R0053,3.4.1,1,2026-06-28,Payment fails at checkout and I still get charged.,iOS
+R0054,3.4.1,4,2026-01-05,"Me encantaría tener un modo oscuro, por favor.",Android
+R0055,3.4.1,1,2026-07-15,Battery drain is terrible since the last version.,Android
+R0056,3.4.1,4,2026-07-28,Would be great to export reports to Excel or CSV.,Android
+R0057,3.3.0,4,2026-03-22,Dark theme needed! The white background is blinding in bed.,iOS
+R0058,3.4.0,3,2026-06-19,Would love a dark mode option.,Android
+R0059,3.4.0,1,2026-03-10,Search returns no results even for things I know exist.,iOS
+R0060,3.2.0,2,2026-03-05,"Can't log in, it says invalid password even though I just reset it.",iOS
+R0061,3.4.1,3,2026-11-13,Why does it need access to my contacts? Just asking.,Android
+R0062,3.4.1,4,2026-05-08,Love the app but please add dark mode and also offline mode.,iOS
+R0063,3.4.1,3,2026-02-13,"Please let me export everything, I need a backup.",iOS
+R0064,3.2.0,2,2026-10-16,Dark theme needed! The white background is blinding in bed.,iOS
+R0065,3.4.1,2,2026-10-27,Payment fails at checkout and I still get charged.,Android
+R0066,3.4.0,1,2026-09-16,Notifications don't arrive until I open the app manually.,iOS
+R0067,3.3.0,2,2026-06-09,Duplicate entries keep showing up after every sync.,iOS
+R0068,3.4.1,1,2026-05-07,Login screen freezes and I have to force close the app.,Android
+R0069,3.4.1,4,2026-04-25,@john_doe21 Wish there was a widget for quick access.,Android
+R0070,3.4.1,3,2026-07-30,Please add fingerprint or Face ID login.,iOS
+R0071,3.4.0,2,2026-08-01,Keeps crashing when I try to upload a photo.,iOS
+R0072,3.4.0,3,2026-07-21,Screen goes blank after tapping the settings icon.,Android
+R0073,3.4.1,3,2026-04-20,"Typing my password every time is annoying, add biometric unlock.",iOS
+R0074,3.4.0,2,2026-01-25,Need Face ID support for login.,Android
+R0075,3.4.1,1,2026-04-19,Duplicate entries keep showing up after every sync.,iOS
+R0076,3.3.0,1,2026-02-17,Battery drain is terrible since the last version.,iOS
+R0077,3.2.0,2,2026-08-07,"Sync is stuck on 'syncing...' forever, my data never updates.",iOS
+R0078,3.4.1,1,2026-06-18,Search returns no results even for things I know exist.,Android
+R0079,3.4.0,4,2026-04-27,I wish I could access my data without internet.,iOS
+R0080,3.3.0,4,2026-06-07,"Need offline support, the app is useless without a connection.",iOS
+R0081,3.4.0,3,2026-04-14,Please add offline mode so I can use it on the metro.,Android
+R0082,3.3.0,3,2026-10-18,Dark theme needed! The white background is blinding in bed.,Android
+R0083,3.3.0,3,2026-03-28,"Please let me export everything, I need a backup.",Android
+R0084,3.2.0,1,2026-01-29,Notifications don't arrive until I open the app manually.,iOS
+R0085,3.4.0,4,2026-10-18,@john_doe21 Been using it for two years and it just keeps getting better.,Android
+R0086,3.3.0,3,2026-03-04,Battery drain is terrible since the last version.,Android
+R0087,3.3.0,3,2026-02-09,"Please add a dark mode, my eyes hurt at night.",Android
+R0088,3.4.0,4,2026-10-04,"@priya_s Needs a widget and export to PDF, otherwise it's great.",iOS
+R0089,3.4.0,1,2026-06-04,Battery drain is terrible since the last version.,Android
+R0090,3.3.0,3,2026-04-29,It would be great to sync with my calendar app.,iOS
+R0091,3.4.0,4,2026-11-29,"Crashes on launch, and it would be nice to have Face ID login too.",iOS
+R0092,3.4.1,3,2026-04-10,Please add a widget so I can see today's summary quickly.,Android
+R0093,3.4.0,5,2026-04-03,Calendar integration is badly needed.,iOS
+R0094,3.4.0,5,2026-05-28,Please add Google Calendar sync.,Android
+R0095,3.4.1,3,2026-02-15,@mike_t Dark theme needed! The white background is blinding in bed.,Android
+R0096,3.4.1,2,2026-07-09,Would love a dark mode option.,iOS
+R0097,3.4.0,5,2026-10-25,"@rahul_k92 Fantastic customer support, they fixed my issue in a day.",Android
+R0098,3.2.0,1,2026-11-01,Login screen freezes and I have to force close the app.,iOS
+R0099,3.2.0,2,2026-09-12,"Can't log in, it says invalid password even though I just reset it.",iOS
+R0100,3.4.1,5,2026-04-16,Add an option to export my data as PDF.,iOS
+R0101,3.4.0,3,2026-02-03,Bitte fügen Sie einen Offline-Modus hinzu.,iOS
+R0102,3.3.0,5,2026-04-24,Been using it for two years and it just keeps getting better.,Android
+R0103,3.4.0,3,2026-04-15,"Sync is stuck on 'syncing...' forever, my data never updates.",iOS
+R0104,3.4.0,2,2026-01-17,Please add offline mode so I can use it on the metro.,iOS
+R0105,3.4.0,1,2026-10-27,Screen goes blank after tapping the settings icon.,Android
+R0106,3.4.0,1,2026-12-03,"Can't log in, it says invalid password even though I just reset it.",Android
+R0107,3.3.0,2,2026-12-06,App crashes every time I open it after the update.,iOS
+R0108,3.4.1,1,2026-04-29,App crashes every time I open it after the update.,Android
+R0109,3.4.1,4,2026-05-12,"Add offline access please, travelling a lot and signal is bad.",Android
+R0110,3.3.0,2,2026-05-04,Keeps crashing when I try to upload a photo.,iOS
+R0111,3.4.1,2,2026-06-17,The app is extremely slow to load the home screen.,Android
+R0112,3.3.0,3,2026-10-14,"L'application est excellente, très facile à utiliser. Merci !",Android
+R0113,3.4.1,3,2026-03-17,"@sarah.m இந்த ஆப் மிகவும் நன்றாக உள்ளது, டார்க் மோடு சேர்க்கவும்.",iOS
+R0114,3.4.0,4,2026-01-26,Would love a dark mode option.,Android
+R0115,3.4.1,5,2026-05-17,A home screen widget would be really useful.,iOS
+R0116,3.4.1,2,2026-11-22,Please add Google Calendar sync.,Android
+R0117,3.4.1,4,2026-08-09,"@mike_t Great update, everything feels faster and smoother.",Android
+R0118,3.4.1,5,2026-06-19,"@priya_s Simple, fast and reliable. Thank you!",Android
+R0119,3.2.0,5,2026-04-06,"@mike_t Works perfectly for me, five stars.",Android
+R0120,3.4.0,4,2026-06-28,Beautiful interface and very intuitive.,iOS
+R0121,3.3.0,2,2026-05-19,"Can't log in, it says invalid password even though I just reset it.",Android
+R0122,3.4.1,5,2026-07-01,"Great update, everything feels faster and smoother.",Android
+R0123,3.4.1,3,2026-08-21,"Missing export feature, I have to screenshot everything.",iOS
+R0124,3.2.0,2,2026-06-02,Screen goes blank after tapping the settings icon.,Android
+R0125,3.4.0,3,2026-03-29,Please add offline mode so I can use it on the metro.,iOS
+R0126,3.3.0,1,2026-10-11,Keeps crashing when I try to upload a photo.,Android
+R0127,3.4.1,4,2026-11-26,Need Face ID support for login.,Android
+R0128,3.2.0,4,2026-02-22,"Add offline access please, travelling a lot and signal is bad.",Android
+R0129,3.4.1,2,2026-05-02,"Needs a widget and export to PDF, otherwise it's great.",Android
+R0130,3.3.0,2,2026-07-27,Search returns no results even for things I know exist.,Android
+R0131,3.2.0,4,2026-02-03,"Add offline access please, travelling a lot and signal is bad.",Android
+R0132,3.4.0,4,2026-02-05,Been using it for two years and it just keeps getting better.,iOS
+R0133,3.3.0,2,2026-07-21,Dark theme needed! The white background is blinding in bed.,Android
+R0134,3.2.0,2,2026-02-16,The app is extremely slow to load the home screen.,Android
+R0135,3.3.0,4,2026-08-16,Please add calendar sync and let me customise notifications.,Android
+R0136,3.4.1,2,2026-10-11,Notifications don't arrive until I open the app manually.,Android
+R0137,3.4.0,2,2026-11-16,Payment fails at checkout and I still get charged.,iOS
+R0138,3.2.0,1,2026-08-29,Login screen freezes and I have to force close the app.,iOS
+R0139,3.4.0,4,2026-04-15,"Add offline access please, travelling a lot and signal is bad.",iOS
+R0140,3.4.0,2,2026-09-25,"Need offline support, the app is useless without a connection.",Android
+R0141,3.2.0,3,2026-06-29,@mike_t Wish there was a widget for quick access.,iOS
+R0142,3.4.0,3,2026-02-12,"Please add a dark mode, my eyes hurt at night.",Android
+R0143,3.4.0,2,2026-04-16,The app is extremely slow to load the home screen.,Android
+R0144,3.4.0,3,2026-03-30,"Please let me export everything, I need a backup.",Android
+R0145,3.4.1,5,2026-06-03,"Let me customise notifications, too many alerts and I can't turn off specific ones.",Android
+R0146,3.4.1,1,2026-01-11,Search returns no results even for things I know exist.,Android
+R0147,3.3.0,4,2026-04-02,A home screen widget would be really useful.,iOS
+R0148,3.4.1,3,2026-09-02,"Recommended by a friend, still trying it out.",iOS
+R0149,3.4.0,2,2026-08-05,"Sync is stuck on 'syncing...' forever, my data never updates.",Android
+R0150,3.3.0,2,2026-02-24,Keeps crashing when I try to upload a photo.,iOS
+R0151,3.4.1,2,2026-02-10,App crashes every time I open it after the update.,Android
+R0152,3.4.1,4,2026-01-08,Would love a dark mode option.,iOS
+R0153,3.4.1,3,2026-08-29,I wish I could access my data without internet.,Android
+R0154,3.4.0,3,2026-06-27,Would love a dark mode option.,iOS
+R0155,3.3.0,2,2026-11-24,Login screen freezes and I have to force close the app.,Android
+R0156,3.3.0,4,2026-10-16,"@priya_s Great update, everything feels faster and smoother.",Android
+R0157,3.2.0,4,2026-06-15,Dark theme needed! The white background is blinding in bed.,iOS
+R0158,3.4.1,1,2026-11-10,Payment fails at checkout and I still get charged.,iOS
+R0159,3.3.0,2,2026-10-31,Would be great to export reports to Excel or CSV.,Android
+R0160,3.3.0,3,2026-06-17,"Please add a dark mode, my eyes hurt at night.",iOS
+R0161,3.2.0,5,2026-02-08,"Crashes on launch, and it would be nice to have Face ID login too.",Android
+R0162,3.4.0,4,2026-01-22,@john_doe21 Would be great to export reports to Excel or CSV.,iOS
+R0163,3.2.0,1,2026-08-30,Payment fails at checkout and I still get charged.,iOS
+R0164,3.3.0,4,2026-05-30,La aplicación se cierra sola cada vez que la abro. Por favor arreglen esto.,iOS
+R0165,3.3.0,4,2026-08-27,"Let me customise notifications, too many alerts and I can't turn off specific ones.",Android
+R0166,3.3.0,3,2026-08-25,Duplicate entries keep showing up after every sync.,iOS
+R0167,3.3.0,3,2026-10-30,"Can't log in, it says invalid password even though I just reset it.",Android
+R0168,3.4.0,3,2026-06-26,Why is there still no night mode? Every other app has one.,Android
+R0169,3.3.0,2,2026-04-01,Is there a web version of this app?,Android
+R0170,3.2.0,3,2026-09-21,"Typing my password every time is annoying, add biometric unlock.",Android
+R0171,3.2.0,3,2026-07-01,"Add offline access please, travelling a lot and signal is bad.",Android
+R0172,3.4.0,4,2026-09-04,Please add Google Calendar sync.,iOS
+R0173,3.3.0,5,2026-07-10,Dark theme needed! The white background is blinding in bed.,iOS
