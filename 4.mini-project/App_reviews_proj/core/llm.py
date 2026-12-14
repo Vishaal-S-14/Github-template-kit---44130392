@@ -58,10 +58,12 @@ def check_connection() -> bool:
         client = create_groq_client()
         client.chat.completions.create(
             model=MODEL_NAME,
-            messages=[{"role": "user", "content": "Reply OK."}],
-            max_tokens=5,
-            temperature=0,
-        )
+      messages=messages,
+      temperature=0,
+      reasoning_effort="low",
+      max_tokens=1500,
+      response_format={"type": "json_object"},
+  )
         _CONNECTION_ERROR_MESSAGE = ""
         return True
     except AuthenticationError:
