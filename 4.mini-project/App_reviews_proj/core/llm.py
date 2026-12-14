@@ -19,7 +19,7 @@ from groq import (
 
 from core.config import get_groq_api_key
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 PROMPT_DIR = Path(__file__).resolve().parent.parent / "prompts"
 _PROMPT_NAMES = {
     "classify",
