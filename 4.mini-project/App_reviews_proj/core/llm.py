@@ -58,7 +58,7 @@ def check_connection() -> bool:
         client = create_groq_client()
         client.chat.completions.create(
             model=MODEL_NAME,
-      messages=messages,
+      messages=[{"role": "user", "content": "Reply with the word OK."}],
       temperature=0,
       reasoning_effort="low",
       max_tokens=1500,
