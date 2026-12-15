@@ -122,7 +122,7 @@ helped.
 
 ## Live app
 
-Live app link: **[add deployment URL here]**
+Live app link: https://app-review-miner.streamlit.app
 
 ## Suggested git commit sequence
 
