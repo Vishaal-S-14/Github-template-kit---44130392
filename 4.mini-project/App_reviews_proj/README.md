@@ -39,7 +39,7 @@ CSV upload
 Prompts are loaded from files at runtime. Review text is treated as untrusted
 input, and only the rows and fields needed for each operation are sent in
 batches. No whole CSV is sent to the model. The only LLM provider is Groq, using
-`llama-3.3-70b-versatile` (declared once as `MODEL_NAME` in `core/llm.py`).
+`openai/gpt-oss-20b` (declared once as `MODEL_NAME` in `core/llm.py`).
 
 All item counts, distinct review IDs, averages, splits, and filters are computed
 with pandas, never taken from model output. Each backlog count is checked against

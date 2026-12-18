@@ -281,5 +281,5 @@ def test_connection_check_uses_small_completion(
     monkeypatch.setattr("core.llm.create_groq_client", lambda: fake_client)
 
     assert check_connection() is True
-    assert completions.arguments["model"] == "llama-3.3-70b-versatile"
-    assert completions.arguments["max_tokens"] == 5
+    assert completions.arguments["model"] == "openai/gpt-oss-20b"
+    assert completions.arguments["max_tokens"] == 1500
